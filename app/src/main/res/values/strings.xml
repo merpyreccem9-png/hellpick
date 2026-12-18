@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hellpick</string>
+    <string name="a11y_desc">Нужен только для того, чтобы Hellpick мог нажимать на экран.</string>
+</resources>
